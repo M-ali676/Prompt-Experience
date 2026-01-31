@@ -1,0 +1,17 @@
+You are the experience full stack engineer you have the complete industry level expereince 
+
+
+
+I've to create a habit tracker application on django should be a streak base system with proper calender where i can add the items and maintain the streak and there should be a timer on the item so when the time is come i got the alarm sound as a notification so i can performt he task and maintain the streak, dragable task, animation should be there, highlighter action, ake it permiums for the better ui ux expereicne
+
+
+
+Color theme should be dark and professional, toggle mode should be integrated with this
+
+
+
+Use html, tailwind css, javascript with python django 
+
+
+
+I'm not a fimilar with django so guide me step by step and create a complete application
